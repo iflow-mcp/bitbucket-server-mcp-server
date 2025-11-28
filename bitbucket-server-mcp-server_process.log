@@ -1,0 +1,8 @@
+[2025-11-28 11:11:57] ✅ 获取项目信息: bitbucket-server-mcp-server from https://github.com/garc33/bitbucket-server-mcp-server
+[2025-11-28 11:11:57] ✅ Fork成功: https://github.com/iflow-mcp/bitbucket-server-mcp-server
+[2025-11-28 11:11:57] ✅ 克隆成功: /Users/hanyepeng/Desktop/Code库/auto-L1-7/auto-mcp-upload/data/bitbucket-server-mcp-server
+[2025-11-28 11:11:57] 🔄 开始阅读代码和文档...
+[2025-11-28 11:13:31] ✅ 阅读代码完成: Node.js项目，识别为MCP服务器
+[2025-11-28 11:13:31] ✅ 修改配置文件: 将name改为@iflow-mcp/bitbucket-server-mcp-server
+[2025-11-28 11:13:31] ✅ 构建项目: npm install && npm run build 成功
+[2025-11-28 11:13:31] ✅ 本地测试: MCP服务器可以正常调用list_tools，获取到15个工具
